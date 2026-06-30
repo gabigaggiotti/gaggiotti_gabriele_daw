@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Clima</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor">
+        <main class="card">
+            <h1>Estado del Clima</h1>
+            <div class="buscador">
+                <input type="text" id="ciudad" placeholder="Ingrese una ciudad...">
+                <button id="btnClima">Buscar</button>
+            </div>
+            
+            <div id="estado"></div>
+            
+            <div id="resultado" class="oculto">
+                <h2 id="resCiudad"></h2>
+                <div class="info-clima">
+                    <p><strong>Temperatura:</strong> <span id="resTemp"></span> °C</p>
+                    <p><strong>Velocidad del viento:</strong> <span id="resViento"></span> km/h</p>
+                    <p><strong>Código de clima:</strong> <span id="resCodigo"></span></p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
